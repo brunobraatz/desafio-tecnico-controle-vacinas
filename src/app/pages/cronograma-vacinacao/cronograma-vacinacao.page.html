@@ -1,0 +1,57 @@
+<ion-content>
+
+  <div class="header">
+
+    <div class="header-left">
+
+      <img
+        src="assets/img/vacina.png"
+        class="header-img"
+        alt="Cronograma Vacinal"
+      />
+
+      <div>
+        <h1>Cronograma de Vacinação</h1>
+        <p>Campanhas e períodos de vacinação</p>
+      </div>
+
+    </div>
+
+  </div>
+
+
+  <div class="list">
+
+    <ion-card
+      class="campaign-card"
+      *ngFor="let c of campanhas"
+    >
+
+      <ion-card-content>
+
+        <h2>{{ c.nome }}</h2>
+
+        <p>
+          <strong>Período:</strong>
+          {{ c.inicio }} até {{ c.fim }}
+        </p>
+
+        <p>
+          <strong>Público:</strong>
+          {{ c.publico }}
+        </p>
+
+        <span
+          class="badge"
+          [ngClass]="c.status.toLowerCase()"
+        >
+          {{ c.status }}
+        </span>
+
+      </ion-card-content>
+
+    </ion-card>
+
+  </div>
+
+</ion-content>

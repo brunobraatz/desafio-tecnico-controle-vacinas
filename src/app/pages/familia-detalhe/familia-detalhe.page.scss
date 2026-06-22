@@ -1,0 +1,118 @@
+ion-content {
+  --background: #faf7f4;
+
+}
+
+.header {
+  padding: 20px 16px 10px;
+}
+
+.header-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.header-img {
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+}
+
+.header h1 {
+  margin: 0;
+  font-size: 22px;
+  font-weight: 700;
+  color: #473C33;
+}
+
+.header p {
+  margin: 4px 0 0;
+  font-size: 13px;
+  color: #6b6b6b;
+}
+
+
+.list {
+  padding: 0 16px 20px;
+}
+
+
+.child-card {
+  margin-bottom: 12px;
+  border-radius: 16px;
+  background: #fff;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+.child-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: #ABC270;
+  color: #473C33;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+}
+
+.child-info {
+  flex: 1;
+}
+
+.child-info h2 {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 700;
+  color: #473C33;
+}
+
+.child-info p {
+  margin: 4px 0 0;
+  font-size: 13px;
+  color: #777;
+}
+
+
+.badge {
+  padding: 6px 10px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.em-dia {
+  background: rgba(46, 125, 50, 0.1);
+  color: #2e7d32;
+}
+
+.pendente {
+  background: rgba(198, 40, 40, 0.1);
+  color: #c62828;
+}
+
+.em-dia {
+  color: #2e7d32;
+  font-weight: 600;
+  background: rgba(46, 125, 50, 0.1);
+  padding: 4px 10px;
+  border-radius: 12px;
+  display: inline-block;
+}
+
+.pendente {
+  color: #c62828;
+  font-weight: 600;
+  background: rgba(198, 40, 40, 0.1);
+  padding: 4px 10px;
+  border-radius: 12px;
+  display: inline-block;
+}
+

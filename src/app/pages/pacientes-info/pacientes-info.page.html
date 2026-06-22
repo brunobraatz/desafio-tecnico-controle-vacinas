@@ -1,0 +1,87 @@
+<ion-content class="page">
+
+  <div class="header">
+
+  <div class="header-left">
+
+    <img
+      src="assets/img/familia.png"
+      class="header-img"
+      alt="Famílias"
+    />
+
+    <div>
+      <h1>Famílias</h1>
+      <p>Acompanhe o status vacinal das crianças</p>
+    </div>
+
+  </div>
+
+</div>
+
+  <div class="search-box">
+
+    <ion-card class="search-card">
+  <ion-card-content>
+
+    <input
+      type="text"
+      placeholder="Buscar família, criança ou ID..."
+      [(ngModel)]="searchTerm"
+      (input)="filtrar()"
+    />
+
+  </ion-card-content>
+</ion-card>
+
+  </div>
+
+  <div class="list">
+
+<ion-card
+  class="family-card"
+  *ngFor="let f of familiasFiltradas"
+  (click)="abrirFamilia(f)"
+>
+
+  <ion-card-content>
+
+    <div class="family-row">
+
+      <div class="avatar">
+        {{ getIniciais(f.responsavel) }}
+      </div>
+
+      <div class="family-info">
+
+        <h2>{{ f.responsavel }}</h2>
+        <p>{{ f.filhos.length }} filho(s)</p>
+
+      </div>
+
+<div class="family-status">
+
+  <ion-icon
+    *ngIf="getStatusFamilia(f) === 'pendente'"
+    name="alert-circle-outline"
+    class="alert-icon"
+  ></ion-icon>
+
+  <span
+    class="badge"
+    [ngClass]="getStatusFamilia(f)"
+  >
+    {{ getStatusFamilia(f) === 'pendente' ? 'Pendente' : 'Em dia' }}
+  </span>
+
+</div>
+
+    </div>
+
+  </ion-card-content>
+
+</ion-card>
+
+  </div>
+
+</ion-content>

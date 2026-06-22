@@ -1,0 +1,7 @@
+{
+  "name": "desafio-tecnico-brunobraatz",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}

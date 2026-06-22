@@ -1,0 +1,78 @@
+.page {
+  --background: #faf7f4;
+}
+
+.header {
+  padding: 20px 16px 10px;
+}
+
+.header-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.header-img {
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+}
+
+.header h1 {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 700;
+  color: #473C33;
+}
+
+.header p {
+  margin: 4px 0 0;
+  font-size: 13px;
+  color: #6b6b6b;
+}
+
+
+.list {
+  padding: 0 16px;
+}
+
+.vaccine-card {
+  border-radius: 14px;
+  margin-bottom: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+.highlight {
+  border-left: 5px solid #ABC270;
+}
+
+.badge {
+  display: inline-block;
+  padding: 6px 10px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 600;
+  margin-top: 10px;
+}
+
+.em-dia {
+  color: #2e7d32;
+}
+
+.pendente {
+  color: #c62828;
+}
+
+.status-box {
+  padding: 0 16px;
+  margin-bottom: 10px;
+}
+
+.status-card {
+  padding: 10px;
+  border-radius: 10px;
+  text-align: center;
+  font-weight: 600;
+  background: #fff;
+  color: #473C33;
+}

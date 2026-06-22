@@ -1,0 +1,133 @@
+<ion-content class="home-content">
+
+<div class="header">
+
+  <div class="header-left">
+ 
+    <img
+      src="assets/img/vacinacao.jpg"
+      class="header-img"
+      alt="Vacinação"
+    />
+
+    <div>
+      <h1>Vacina Fácil</h1>
+      <p>Controle e acompanhamento vacinal infantil</p>
+    </div>
+
+  </div>
+
+</div>
+
+
+  <div class="stats-title">
+    Status atual de pacientes
+  </div>
+  
+  <div class="stats-container">
+
+    <ion-card class="stat-card">
+      <ion-card-content>
+        <h2>{{ totalPacientes }}</h2>
+        <p>Pacientes</p>
+      </ion-card-content>
+    </ion-card>
+
+    <ion-card class="stat-card">
+      <ion-card-content>
+        <h2>{{ pacientesEmDia }}</h2>
+        <p>Em dia</p>
+      </ion-card-content>
+    </ion-card>
+
+<ion-card class="stat-card pendentes-card">
+  <ion-card-content>
+    <h2>{{ pacientesPendentes }}</h2>
+    <p>Pendentes</p>
+  </ion-card-content>
+</ion-card>
+
+  </div>
+
+
+<div class="section-title">
+  <h2>Ações rápidas</h2>
+</div>
+
+<div class="actions-container">
+
+  <ion-card class="action-card pacientes-card"
+            (click)="goToPacientes()">
+
+    <ion-card-content>
+
+      <div class="action-left">
+
+        <div class="icon-circle">
+          <ion-icon name="people-outline"></ion-icon>
+        </div>
+
+        <div>
+          <h3>Famílias</h3>
+          <p>Consultar e gerenciar pacientes</p>
+        </div>
+
+      </div>
+
+      <ion-icon class="arrow-icon" name="chevron-forward-outline"></ion-icon>
+
+    </ion-card-content>
+
+  </ion-card>
+
+  <ion-card class="action-card vacinas-card"
+            (click)="goToVacinas()">
+
+    <ion-card-content>
+
+      <div class="action-left">
+
+        <div class="icon-circle">
+          <ion-icon name="medkit-outline"></ion-icon>
+        </div>
+
+        <div>
+          <h3>Vacinas</h3>
+          <p>Saiba mais sobre cada vacina</p>
+        </div>
+
+      </div>
+
+      <ion-icon class="arrow-icon" name="chevron-forward-outline"></ion-icon>
+
+    </ion-card-content>
+
+  </ion-card>
+
+  <ion-card class="action-card cronograma-card"
+            (click)="goToCronogramaVacinacao()">
+
+    <ion-card-content>
+
+      <div class="action-left">
+
+        <div class="icon-circle">
+          <ion-icon name="calendar-outline"></ion-icon>
+        </div>
+
+        <div>
+          <h3>Cronograma</h3>
+          <p>Calendário nacional de vacinação</p>
+        </div>
+
+      </div>
+
+      <ion-icon class="arrow-icon" name="chevron-forward-outline"></ion-icon>
+
+    </ion-card-content>
+
+  </ion-card>
+
+</div>
+
+</ion-content>

@@ -1,0 +1,57 @@
+<ion-content class="page">
+
+  <div class="header">
+
+    <div class="header-left">
+
+      <img
+        src="assets/img/familia.png"
+        class="header-img"
+        alt="Criança"
+      />
+
+      <div>
+        <h1>{{ crianca?.nome }}</h1>
+        <p>{{ crianca?.idade }} anos • Histórico vacinal</p>
+      </div>
+
+    </div>
+
+  </div>
+
+  <div class="status-box">
+
+    <div class="status-card" [ngClass]="getStatusGeral()">
+      {{ getStatusGeral() === 'Pendente' ? 'Vacinação pendente' : 'Em dia' }}
+    </div>
+
+  </div>
+
+  <div class="list">
+
+    <ion-card
+      class="vaccine-card"
+      *ngFor="let vacina of vacinas"
+      [ngClass]="vacina.isImportant ? 'highlight' : ''"
+    >
+
+      <ion-card-content>
+
+        <h2>{{ vacina.nome }}</h2>
+
+        <p>
+          <strong>Recomendação:</strong>
+          {{ vacina.idadeRecomendada }}
+        </p>
+
+        <span class="badge" [ngClass]="vacina.aplicada ? 'em-dia' : 'pendente'">
+          {{ vacina.aplicada ? 'Aplicada' : 'Pendente' }}
+        </span>
+
+      </ion-card-content>
+
+    </ion-card>
+
+  </div>
+
+</ion-content>

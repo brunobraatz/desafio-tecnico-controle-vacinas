@@ -1,0 +1,56 @@
+.welcome {
+  --background: #473C33 !important;
+}
+
+.welcome-wrapper {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  padding: 24px;
+  text-align: center;
+}
+
+.hero {
+  margin-bottom: 30px;
+}
+
+.hero-img {
+  width: 150px;
+  height: 150px;
+  margin-bottom: 16px;
+}
+
+.hero h1 {
+  font-size: 24px;
+  font-weight: 700;
+  color: #ffffff;
+  margin: 0;
+}
+
+.hero p {
+  font-size: 14px;
+  color: #ffffff;
+  margin-top: 8px;
+  max-width: 260px;
+}
+
+.enter-card {
+  width: 85%;
+  max-width: 260px;
+  background: transparent;
+  border-radius: 10px;
+  box-shadow: none;
+}
+
+.enter-button {
+  --background: #ABC270;
+  --color: #473C33;
+
+  font-weight: 600;
+  --border-radius: 10px;
+
+  height: 42px;
+}

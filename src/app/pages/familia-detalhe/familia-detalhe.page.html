@@ -1,0 +1,58 @@
+<ion-content class="ion-padding">
+
+  <div class="header">
+
+    <div class="header-left">
+
+      <img
+        src="assets/img/familia.png"
+        class="header-img"
+        alt="Família"
+      />
+
+      <div>
+        <h1>{{ familia?.responsavel }}</h1>
+        <p>Filhos cadastrados</p>
+      </div>
+
+    </div>
+
+  </div>
+
+  <div class="list">
+
+    <ion-card
+      class="child-card"
+      *ngFor="let filho of familia?.filhos"
+      (click)="abrirCrianca(filho)"
+    >
+
+      <ion-card-content>
+
+        <div class="child-row">
+
+          <div class="avatar">
+            {{ filho.nome[0] }}
+          </div>
+
+          <div class="child-info">
+            <h2>{{ filho.nome }}</h2>
+            <p>{{ filho.idade }} anos</p>
+          </div>
+
+          <span
+            class="badge"
+            [ngClass]="getStatusCrianca(filho)"
+          >
+            {{ getStatusCrianca(filho) === 'pendente' ? 'Pendente' : 'Em dia' }}
+          </span>
+
+        </div>
+
+      </ion-card-content>
+
+    </ion-card>
+
+  </div>
+
+</ion-content>

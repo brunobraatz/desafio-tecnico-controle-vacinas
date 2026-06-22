@@ -1,0 +1,68 @@
+<ion-content>
+
+  <div class="header">
+
+    <div class="header-left">
+
+      <img
+        src="assets/img/vacina.png"
+        class="header-img"
+        alt="Vacinas"
+      />
+
+      <div>
+        <h1>Vacinas</h1>
+        <p>Informações sobre imunização infantil</p>
+      </div>
+
+    </div>
+
+  </div>
+
+<div class="legend">
+
+  <div class="chip chip-highlight">
+    <span class="dot"></span>
+    Importante
+  </div>
+
+  <div class="chip chip-normal">
+    <span class="dot"></span>
+    Demais vacinas
+  </div>
+
+</div>
+
+  <div class="list">
+
+<ion-card
+  class="vaccine-card"
+  *ngFor="let v of vacinas"
+  [class.vaccine-highlight]="v.isImportant === true"
+>
+
+  <ion-card-content>
+
+    <h2>{{ v.nome }}</h2>
+
+    <p>
+      <strong>Idade recomendada:</strong>
+      {{ v.idadeRecomendada }}
+    </p>
+
+    <p>
+      <strong>Descrição:</strong>
+      {{ v.descricao }}
+    </p>
+
+    <span class="badge">
+      {{ v.status }}
+    </span>
+
+  </ion-card-content>
+
+</ion-card>
+
+  </div>
+
+</ion-content>
